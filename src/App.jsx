@@ -1,5 +1,17 @@
 import React, { useState } from 'react';
 import { Routes, Route, Navigate } from 'react-router-dom';
+import Sidebar from './components/Sidebar';
+import Header from './components/Header';
+import Home from './pages/Home';
+import PatientDashboard from './pages/PatientDashboard';
+import DoctorDashboard from './pages/DoctorDashboard';
+import DoctorDirectory from './pages/DoctorDirectory';
+import AppointmentBooking from './pages/AppointmentBooking';
+import AppointmentCalendar from './pages/AppointmentCalendar';
+import VirtualConsultation from './pages/VirtualConsultation';
+import EPrescription from './pages/EPrescription';
+import MedicalRecords from './pages/MedicalRecords';
+import ProfileSettings from './pages/ProfileSettings';
 
 
 export default function App() {
